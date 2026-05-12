@@ -1,0 +1,30 @@
+{
+  "name": "strava-mcp",
+  "version": "0.1.0",
+  "description": "MCP server exposing Strava training data (athlete profile, stats, activities, streams) to Claude.",
+  "type": "module",
+  "bin": {
+    "strava-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "auth": "node dist/auth.js",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
